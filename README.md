@@ -53,7 +53,7 @@ These are exploratory associations, not proof that any climate condition caused 
 | File | What it is |
 |---|---|
 | [Weather.sql](Weather.sql) | Analysis view and all queries (MySQL) |
-| [Climate_EDA.docx](Climate_EDA.docx) | Written report: situation, complication, resolution |
+| [Climate EDA.docx](Climate%20EDA.docx) | Written report: situation, complication, resolution |
 
 ## Tools
 MySQL · Microsoft Word
